@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* src/index.css or globals.css */
+.font-display { font-family: "Baloo 2", system-ui, sans-serif; }
+.font-body    { font-family: "Quicksand", system-ui, sans-serif; }
+.font-cursive { font-family: "Satisfy", cursive; }
+
